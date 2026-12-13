@@ -1,0 +1,25 @@
+test_collision (test_search.TestSearch.test_collision) ... ok
+test_counts (test_search.TestSearch.test_counts) ... ok
+test_exhaustive (test_search.TestSearch.test_exhaustive) ... ok
+test_overlap (test_search.TestSearch.test_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.073s
+
+OK
+Python 3.14.2 AMD EPYC 7763 64-Core Processor
+ 12/108 inputs checked   n=  1000  m=  8
+ 24/108 inputs checked   n=  1000  m= 32
+ 36/108 inputs checked   n=  1000  m=128
+ 48/108 inputs checked   n= 10000  m=  8
+ 60/108 inputs checked   n= 10000  m= 32
+ 72/108 inputs checked   n= 10000  m=128
+ 84/108 inputs checked   n=100000  m=  8
+ 96/108 inputs checked   n=100000  m= 32
+108/108 inputs checked   n=100000  m=128
+PASS: 108 inputs x 3 methods x 7 timed runs = 2268 checks
+n=100000, m=128    Naive (ms)    KMP (ms)     RK (ms)
+R4                   12.9248      9.6398     23.8819
+R26                  11.4982      7.6712     23.8303
+Fail                472.9170     15.3037     24.0194
+End                 469.3969     15.2288     23.6028

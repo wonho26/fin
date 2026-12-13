@@ -1,0 +1,5 @@
+{
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "os": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+  "python": "3.14.2"
+}
