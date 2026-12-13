@@ -28,9 +28,3 @@ Windows에서 python 대신 py, macOS/Linux에서는 python3을 사용할 수 �
 - 그림을 다시 만들려면 선택적으로 python -m pip install matplotlib 후 python plots.py results 을 실행한다.
   그림 파일은 results/에 생성된다. 보고서용 그래프는 통합 데이터로 별도 생성한다.
 
-## 참고 및 작성 지원
-Sedgewick & Wayne, Algorithms 4/e §5.3 https://algs4.cs.princeton.edu/53substring/
-Knuth, Morris & Pratt (1977), https://doi.org/10.1137/0206024
-Karp & Rabin (1987), https://doi.org/10.1147/rd.312.0249
-ChatGPT를 이용해 검색 함수, 데이터 생성, 계측, 테스트, 그래프 및 설명을 작성했다.
-외부 구현을 복사하지 않았으며, 검색 시간에 포함되는 코드는 search.py에서 확인할 수 있다.
